@@ -1,0 +1,36 @@
+#include <iostream>
+using namespace std;
+
+// Function to calculate total marks
+int calculateTotal(int mark1, int mark2, int mark3)
+{
+    return mark1 + mark2 + mark3;
+}
+
+// Function to calculate average marks
+float calculateAverage(int total)
+{
+    return total / 3.0;
+}
+
+// Function to display the result
+void displayResult(int total, float average)
+{
+    cout << "Total Marks: " << total << endl;
+    cout << "Average Marks: " << average << endl;
+}
+
+int main()
+{
+    int mark1 = 80;
+    int mark2 = 75;
+    int mark3 = 90;
+
+    // Calling functions
+    int total = calculateTotal(mark1, mark2, mark3);
+    float average = calculateAverage(total);
+
+    displayResult(total, average);
+
+    return 0;
+}
